@@ -1,20 +1,20 @@
 {
-  "name": "pysui",
-  "package": "pysui",
-  "version": "1.0.0",
-  "title": "مكتبة pysui — مكتبة pysui للغة APL للغة APL",
-  "description": "مكتبة pysui للغة APL. كلمات عربية للغة APL تلف حزمة pysui.",
-  "entry": "pysui_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysui"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysui"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysui"
+ "name": "pysui",
+ "package": "pysui",
+ "version": "1.0.0",
+ "title": "مكتبة pysui للغة APL",
+ "description": "مكتبة pysui للغة APL. كلمات عربية للغة APL تلف حزمة pysui.",
+ "entry": "pysui_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysui"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysui"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysui"
 }
